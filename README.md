@@ -1,2 +1,0 @@
-# Harrison Christian Academy
-
